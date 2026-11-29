@@ -1,0 +1,5 @@
+{
+  "type": "create_lite:pressing",
+  "ingredients": [{ "item": "minecraft:iron_ingot" }],
+  "results": [{ "id": "create_lite:iron_sheet", "count": 1 }]
+}

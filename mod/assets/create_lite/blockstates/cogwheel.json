@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "create_lite:block/cogwheel"
+    },
+    "axis=z": {
+      "model": "create_lite:block/cogwheel",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "create_lite:block/cogwheel",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

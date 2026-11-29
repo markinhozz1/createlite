@@ -1,0 +1,27 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "create_lite:block/water_wheel",
+      "x": 90
+    },
+    "facing=up": {
+      "model": "create_lite:block/water_wheel",
+      "x": 270
+    },
+    "facing=north": {
+      "model": "create_lite:block/water_wheel"
+    },
+    "facing=south": {
+      "model": "create_lite:block/water_wheel",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "create_lite:block/water_wheel",
+      "y": 270
+    },
+    "facing=east": {
+      "model": "create_lite:block/water_wheel",
+      "y": 90
+    }
+  }
+}

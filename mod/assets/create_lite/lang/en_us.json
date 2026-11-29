@@ -1,0 +1,21 @@
+{
+  "block.create_lite.shaft": "Shaft",
+  "item.create_lite.shaft": "Shaft",
+  "block.create_lite.cogwheel": "Cogwheel",
+  "item.create_lite.cogwheel": "Cogwheel",
+  "block.create_lite.large_cogwheel": "Large Cogwheel",
+  "item.create_lite.large_cogwheel": "Large Cogwheel",
+  "block.create_lite.gearbox": "Gearbox",
+  "item.create_lite.gearbox": "Gearbox",
+  "block.create_lite.hand_crank": "Hand Crank",
+  "item.create_lite.hand_crank": "Hand Crank",
+  "block.create_lite.water_wheel": "Water Wheel",
+  "item.create_lite.water_wheel": "Water Wheel",
+  "block.create_lite.mechanical_press": "Mechanical Press",
+  "item.create_lite.mechanical_press": "Mechanical Press",
+  "block.create_lite.depot": "Depot",
+  "item.create_lite.depot": "Depot",
+  "item.create_lite.iron_sheet": "Iron Sheet",
+  "item.create_lite.golden_sheet": "Golden Sheet",
+  "item.create_lite.copper_sheet": "Copper Sheet"
+}

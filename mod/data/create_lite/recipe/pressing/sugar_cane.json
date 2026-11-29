@@ -1,0 +1,5 @@
+{
+  "type": "create_lite:pressing",
+  "ingredients": [{ "item": "minecraft:sugar_cane" }],
+  "results": [{ "id": "minecraft:paper", "count": 1 }]
+}

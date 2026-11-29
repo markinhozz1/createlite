@@ -1,0 +1,21 @@
+{
+  "block.create_lite.shaft": "Eixo",
+  "item.create_lite.shaft": "Eixo",
+  "block.create_lite.cogwheel": "Engrenagem",
+  "item.create_lite.cogwheel": "Engrenagem",
+  "block.create_lite.large_cogwheel": "Engrenagem grande",
+  "item.create_lite.large_cogwheel": "Engrenagem grande",
+  "block.create_lite.gearbox": "Caixa de engrenagens",
+  "item.create_lite.gearbox": "Caixa de engrenagens",
+  "block.create_lite.hand_crank": "Manivela",
+  "item.create_lite.hand_crank": "Manivela",
+  "block.create_lite.water_wheel": "Roda d'\u00e1gua",
+  "item.create_lite.water_wheel": "Roda d'\u00e1gua",
+  "block.create_lite.mechanical_press": "Prensa mec\u00e2nica",
+  "item.create_lite.mechanical_press": "Prensa mec\u00e2nica",
+  "block.create_lite.depot": "Dep\u00f3sito",
+  "item.create_lite.depot": "Dep\u00f3sito",
+  "item.create_lite.iron_sheet": "Chapa de ferro",
+  "item.create_lite.golden_sheet": "Chapa de ouro",
+  "item.create_lite.copper_sheet": "Chapa de cobre"
+}

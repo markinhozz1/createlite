@@ -1,0 +1,13 @@
+id = "create_lite"
+name = "Create Lite"
+version = "0.1.0"
+description = "Eixo, engrenagem, caixa de engrenagens, manivela, roda d'água e prensa. MVP em WASM."
+authors = ["Marcos"]
+license = "MIT"
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+
+[wasm]
+sha512 = "f2cd3971ecdd0c75b0503d1609790b703163fbf8144764e32da69358ec1ba2450b5c0fde9e4e381c3b400f348d57801b56079299837da290c4f8360d9d36534b"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
