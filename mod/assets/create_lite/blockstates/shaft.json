@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "create_lite:block/shaft"
+    },
+    "axis=z": {
+      "model": "create_lite:block/shaft",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "create_lite:block/shaft",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

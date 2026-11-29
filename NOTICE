@@ -1,0 +1,25 @@
+Create Lite
+Copyright (c) 2026 Marcos
+
+Este projeto reimplementa, em Rust, um recorte do comportamento do mod Create.
+O código do Create não foi copiado.
+
+Create
+Copyright (c) simibubi and the Create contributors
+Licença: MIT
+Repositório: https://github.com/Creators-of-Create/Create
+Tag usada como referência de comportamento e de valores: mc1.21.1-6.0.10
+
+Os números de RPM, de stress e as razões de engrenagem vêm dessa tag. Os
+testes em crates/create-lite-kinetics/tests/parity.rs citam arquivo e linha.
+Texturas, modelos e sons do Create são de todos os direitos reservados e não
+estão neste repositório. Os PNGs em mod/assets/create_lite são blocos de cor
+sólida feitos para este mod.
+
+Horizon
+O mod WASM fala só com a API do commit
+f1bb66f353cf67f2aa4665293fc75c8d91186fc7 do fork
+https://github.com/rdbtCVS/horizon
+(histórico do nightly usado no teste "wasm mods loaded").
+O Horizon é LGPL-3.0. Este mod não incorpora código do Horizon: o
+`cargo-horizon-mod` desse commit compila e empacota o .hmod.
